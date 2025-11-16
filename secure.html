@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Secure Checkout</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mystery+Quest&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </head>
+  <body>
+
+    <!-- nav bar -->
+
+<nav class="navbar navbar-expand-lg" style="background:#301e5e;">
+  <div class="container">
+
+    <h1><a class="navbar-brand text-white fw-bold fs-3 metal" href="index.html">
+      Thememarket
+    </a></h1>
+
+    <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-around" id="navMenu">
+      <ul class="navbar-nav gap-4">
+        <li class="nav-item"><a class="nav-link text-white fw-bold" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link text-white fw-bold" href="temes.html">Themes</a></li>
+        <li class="nav-item"><a class="nav-link text-white fw-bold" href="templates.html">Templates</a></li>
+        <li class="nav-item"><a class="nav-link text-white fw-bold" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link text-white fw-bold" href="contact.html">Contact</a></li>
+      </ul>
+
+    <div class="d-flex align-items-center gap-4">
+        <!-- Button trigger modal -->
+ <button class="text-white fs-4 border-0 btn" data-bs-toggle="modal" data-bs-target="#staticBackdrop-1">
+        <i class='bx bx-user-circle display-6'></i>
+      </button>
+
+<!-- Modal -->
+<div class="modal fade" id="staticBackdrop-1" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+      <div class="modal-body">
+<div class="container">
+  <div class="row">
+
+    <!-- RIGHT SIDE FORM -->
+    <div class="col-md-12 d-flex justify-content-center align-items-center">
+
+      <div class="w-75">
+
+        <h2 class="fw-bold text-center mb-4">Sign in</h2>
+
+        <div class="mb-3">
+          <input type="text" class="form-control" placeholder="Full name">
+        </div>
+
+        <div class="mb-3">
+          <input type="email" class="form-control" placeholder="Email">
+        </div>
+
+        <div class="form-check mb-3">
+          <input class="form-check-input " type="checkbox">
+          <label class="form-check-label" for="terms">
+            I understood the <a href="#">terms & policy</a>.
+          </label>
+        </div>
+
+        <button class="btn btn-success w-100 mb-3">Create Account</button>
+
+        <div class="d-flex align-items-center mb-3">
+          <div class="flex-grow-1 border-bottom border-secondary"></div>
+          <span class="px-2">OR</span>
+          <div class="flex-grow-1 border-bottom border-secondary"></div>
+        </div>
+
+        <button class="btn btn-outline-dark w-100 mb-3">
+          <img src="https://www.svgrepo.com/show/475656/google-color.svg"
+               width="20" class="me-2">
+          Sign in with Google
+        </button>
+
+        <p class="text-center">
+          Already have an account?
+          <a href="#" class="text-danger">Log in</a>
+        </p>
+
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+      <a href="cart.html" class="position-relative text-white">
+        <i class='bx bxs-cart display-6'></i>
+        <span class="position-absolute top-0 start-100 translate-middle px-2 rounded-circle bg-danger">
+          4
+        </span>
+      </a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+
+<div class="container py-5">
+
+  <h3 class="mb-4 fw-bold">Secure Checkout</h3><hr>
+
+  <div class="row g-4 mt-4">
+    <div class="col-lg-8">
+      <div class="border rounded p-4 mb-4">
+        <h6 class="mb-3">Contact Details</h6>
+
+        <div class="row g-3">
+          <div class="col-md-6">
+            <label class="form-label">First Name</label>
+            <input type="text" class="form-control">
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label">Last Name</label>
+            <input type="text" class="form-control">
+          </div>
+
+          <div class="col-12">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control">
+          </div>
+
+          <div class="col-md-3">
+            <label class="form-label">Phone Code</label>
+            <select class="form-select">
+              <option>+91</option>
+              <option>+1</option>
+              <option>+44</option>
+              <option>+88</option>
+            </select>
+          </div>
+
+          <div class="col-md-9">
+            <label class="form-label">Phone Number</label>
+            <input type="number" class="form-control">
+          </div>
+        </div>
+      </div>
+
+      <!-- Shipping Details -->
+      <div class="border rounded p-4 mb-4">
+        <h6 class="mb-3">Shipping Details</h6>
+
+        <div class="row g-3">
+          <div class="col-12">
+            <label class="form-label">Flat/House no.</label>
+            <input type="text" class="form-control">
+          </div>
+
+          <div class="col-12">
+            <label class="form-label">Address</label>
+            <input type="text" class="form-control">
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label">City</label>
+            <input type="text" class="form-control">
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label">State</label>
+            <input type="text" class="form-control">
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label">Postal Code</label>
+            <input type="text" class="form-control">
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label">Famous Landmark</label>
+            <input type="text" class="form-control">
+          </div>
+
+          <div class="col-12">
+            <div class="form-check mt-2">
+              <input class="form-check-input border-secondary" type="checkbox" id="sameAddress">
+              <label class="form-check-label" for="sameAddress">
+                My shipping and billing address are the same
+              </label>
+            </div>
+          </div>
+        </div>
+      </div>
+       <div class="text-end me-4">
+      <button class="btn px-4 sha-1" style="background-color: #54cc2f;">
+        <a href="payment.html" class="text-decoration-none text-white fw-semibold">Continue</a>
+      </button>
+      </div>
+    </div>
+
+    <!-- RIGHT SIDE ORDER SUMMARY -->
+    <div class="col-lg-4">
+
+      <div class="border rounded p-4 bg-light">
+        <div class="d-flex justify-content-between mb-2">
+          <h6 class="fw-bold">Order Summary</h6>
+          <span class="fw-semibold">4 Items</span>
+        </div>
+
+        <div class="d-flex justify-content-between small mb-2 text-muted">
+          <span>Wordpress Theme</span>
+          <span>₹8,783</span>
+        </div>
+
+        <div class="d-flex justify-content-between small text-muted mb-2">
+          <span>Restaurant Template</span>
+          <span>₹1,064</span>
+        </div>
+
+        <div class="d-flex justify-content-between text-muted small mb-2">
+          <span>Avada - Website Builder</span>
+          <span>₹1,064</span>
+        </div>
+
+        <div class="d-flex justify-content-between text-muted small">
+          <span>CreativeStudio - Agency</span>
+          <span>₹1,330</span>
+        </div> <hr>
+
+        <div class="d-flex justify-content-between fw-semibold small mb-2" style="color: rgb(110, 240, 4);">
+          <span>Total Discount</span>
+          <span>₹532</span>
+        </div>
+
+        <div class="d-flex text-muted justify-content-between small mb-3">
+          <span>Handling Fee</span>
+          <span>₹0.00</span>
+        </div>
+
+        <div class="d-flex justify-content-between fw-bold">
+          <span>Total</span>
+          <span>₹11,709</span>
+        </div>
+      </div>
+
+      <p class="text-center mt-2 small text-muted fw-semibold lead">
+        <i class='bx bxs-lock'></i> Secure Checkout
+      </p>
+    </div>
+
+  </div>
+</div>
+
+  <!-- Footer -->
+  <footer class=" text-white pt-5 pb-3" style="background:#301e5e;">
+    <div class="container">
+      <div class="row gy-4 align-items-start">
+        <!-- Brand / Left column -->
+        <div class="col-6 col-md-6">
+          <h2 class="fst-italic fw-bold mb-3 metal" style="letter-spacing:.3px"><a href="index.html" class="text-decoration-none text-white">ThemeMarket</a></h2>
+
+          <ul class="list-unstyled small">
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">All Items</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">WordPress Themes</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">HTML Templates</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">UI Templates</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Plugins</a></li>
+          </ul>
+        </div>
+
+        <!-- Middle columns (3 lists) -->
+        <div class="col-6 col-md-2">
+          <h6 class="text-white fw-semibold mb-3">Company</h6>
+          <ul class="list-unstyled small">
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">About</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Careers</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Contact</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Press</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Blog</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-2">
+          <h6 class="text-white fw-semibold mb-3">Support</h6>
+          <ul class="list-unstyled small">
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Help Center</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Documentation</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Forums</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Contact Support</a></li>
+          </ul>
+        </div>
+
+        <div class="col-5 col-md-2">
+          <h6 class="text-white fw-semibold mb-3">Legal</h6>
+          <ul class="list-unstyled small">
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Terms of Service</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">Privacy Policy</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none">License Agreement</a></li>
+          </ul>
+          <div class="d-flex gap-2">
+              <!-- simple letter placeholders for icons (Bootstrap-only) -->
+              <a href="#" class="btn btn-light rounded-3 p-1 d-inline-flex align-items-center justify-content-center" aria-label="Facebook"><i class='bx bxl-facebook'></i></a>
+              <a href="#" class="btn btn-light rounded-3 p-1 d-inline-flex align-items-center justify-content-center" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+              <a href="#" class="btn btn-light rounded-3 p-1 d-inline-flex align-items-center justify-content-center" aria-label="Twitter"><i class='bx bxl-twitter'></i></a>
+              <a href="#" class="btn btn-light rounded-3 p-1 d-inline-flex align-items-center justify-content-center" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+            </div>
+        </div>
+      </div>
+
+      <!-- Divider line -->
+      <div class="row">
+        <div class="col-12">
+          <hr class="border-secondary mt-2 mb-2">
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="row">
+        <div class="col-12 text-center">
+          <small class="text-white">© 2025 ThemeMarket. All rights reserved.</small>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

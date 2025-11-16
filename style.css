@@ -1,0 +1,56 @@
+.sha{
+    box-shadow: 0px 6px 12px rgba(0,0,0,0.2);
+}
+.box{
+    background-color: rgb(216, 250, 187);
+}
+.box-1{
+    background-color: rgb(192, 220, 238);
+}
+.tc{
+    color: #060331;
+}
+.bg{
+    background-color:#060331 ;
+}
+.but{
+    background-color: rgb(60, 219, 60);
+}
+.sha-1{
+    box-shadow: 0px 10px 6px rgba(0,0,0,0.5);
+}
+.f{
+    background-color: skyblue;
+}
+.liner{
+    background: linear-gradient(to right,rgb(77, 2, 77),rgb(77, 2, 77),rgb(109, 18, 109),rgb(184, 49, 49));
+}
+.accordion-button::after,.accordion-button:not(.collapsed)::after {
+  filter: invert(65%) sepia(56%) saturate(749%) hue-rotate(120deg) brightness(100%) contrast(90%);
+}
+.box-2{
+    background-color: rgb(18, 4, 31);
+}
+.gradient-text {
+  background:linear-gradient(to right,rgb(60, 29, 197),rgb(219, 3, 165));
+  -webkit-background-clip:text;
+  -webkit-text-fill-color: transparent;
+}
+.liner-1{
+    background: linear-gradient(to right,rgb(60, 29, 197),rgb(219, 3, 165));
+}
+.liner-2{
+    background: linear-gradient(to right,rgb(60, 29, 197),rgb(60, 29, 197),rgb(219, 3, 165));
+}
+.metal {
+  font-family: "Mystery Quest", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+.filter-box {
+            max-height: 90vh;
+            overflow-y: auto;
+        }
+#colinput::placeholder{
+    color: white;
+}
